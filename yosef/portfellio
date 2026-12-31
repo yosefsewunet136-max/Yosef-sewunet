@@ -1,0 +1,639 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Yosef Sewunet Mekonnen - Biotechnology Student, Bioinformatics Researcher and Software Developer">
+<title>Yosef Sewunet Mekonnen | Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #07111f;
+  --card: #101e30;
+  --primary: #38bdf8;
+  --secondary: #818cf8;
+  --text: #e5edf7;
+  --muted: #9aabc0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+.container {
+  width: 90%;
+  max-width: 1150px;
+  margin: auto;
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(7,17,31,.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #1d3045;
+}
+
+.nav-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 75px;
+}
+
+.logo {
+  color: var(--primary);
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: var(--text);
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.nav-links a:hover {
+  color: var(--primary);
+}
+
+.hero {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  padding: 70px 0;
+}
+
+.hero-content {
+  max-width: 800px;
+}
+
+.tag {
+  display: inline-block;
+  color: var(--primary);
+  background: #102d42;
+  border: 1px solid #164e70;
+  padding: 7px 15px;
+  border-radius: 30px;
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-size: clamp(35px, 6vw, 65px);
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: var(--primary);
+}
+
+.hero p {
+  color: var(--muted);
+  font-size: 17px;
+  max-width: 700px;
+  margin-bottom: 30px;
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  padding: 12px 23px;
+  border-radius: 7px;
+  font-weight: 600;
+  font-size: 14px;
+  transition: .3s;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: #07111f;
+}
+
+.btn-outline {
+  color: var(--primary);
+  border: 1px solid var(--primary);
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+section {
+  padding: 85px 0;
+}
+
+.section-title {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.section-subtitle {
+  color: var(--muted);
+  margin-bottom: 35px;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 30px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid #1d3045;
+  padding: 28px;
+  border-radius: 13px;
+}
+
+.card p {
+  color: var(--muted);
+}
+
+.info {
+  margin-bottom: 12px;
+}
+
+.info strong {
+  color: var(--primary);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.skill-card h3,
+.project-card h3 {
+  color: var(--primary);
+  margin-bottom: 12px;
+}
+
+.skill-card p {
+  color: var(--muted);
+}
+
+.education {
+  border-left: 3px solid var(--primary);
+  padding-left: 25px;
+}
+
+.education h3 {
+  margin-bottom: 10px;
+}
+
+.education p {
+  color: var(--muted);
+}
+
+.project-card {
+  transition: .3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--primary);
+}
+
+.project-card p {
+  color: var(--muted);
+  margin-bottom: 15px;
+}
+
+.project-link {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 15px 0;
+}
+
+.tags span {
+  background: #1b3047;
+  color: #b8dff8;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 11px;
+}
+
+.experience {
+  margin-bottom: 22px;
+}
+
+.experience h3 {
+  color: var(--primary);
+}
+
+.experience p {
+  color: var(--muted);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.contact-card a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+footer {
+  border-top: 1px solid #1d3045;
+  text-align: center;
+  padding: 25px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+@media(max-width: 768px) {
+  .nav-content {
+    flex-direction: column;
+    padding: 15px 0;
+    gap: 12px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .about-grid,
+  .grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    min-height: 75vh;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="container nav-content">
+<div class="logo">YOSEF.</div>
+<ul class="nav-links">
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</div>
+</nav>
+
+<!-- HOME -->
+<section class="hero" id="home">
+<div class="container hero-content">
+
+<div class="tag">Biotechnology | Bioinformatics | Research</div>
+
+<h1>Hello, I'm <span>Yosef Sewunet Mekonnen</span></h1>
+
+<p>
+A fourth-year Biotechnology student at Wollo University,
+passionate about molecular biology, bioinformatics,
+genomics, scientific research, and software development.
+I combine laboratory knowledge with computational
+approaches to solve biological problems.
+</p>
+
+<div class="buttons">
+<a href="#projects" class="btn btn-primary">Explore My Projects</a>
+<a href="#contact" class="btn btn-outline">Contact Me</a>
+</div>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<div class="container">
+<h2 class="section-title">About Me</h2>
+<p class="section-subtitle">Discover my academic and professional background.</p>
+
+<div class="about-grid">
+
+<div class="card">
+<h3>Who I Am</h3>
+<br>
+<p>
+I am a motivated fourth-year BSc Biotechnology student
+at Wollo University, Ethiopia, expected to graduate in 2027.
+My academic and research interests include molecular biology,
+microbiology, genetics, genomics, and bioinformatics.
+</p>
+<br>
+<p>
+I have practical experience in PCR, DNA extraction,
+agarose gel electrophoresis, microbial culture, and
+computational PCR primer design.
+</p>
+<br>
+<p>
+I am also a co-developer of the Wollo University
+Laboratory Management System (WULMS), a software
+project designed to improve university laboratory
+operations and resource management.
+</p>
+</div>
+
+<div class="card">
+<h3>Personal Information</h3>
+<br>
+<div class="info"><strong>Institution:</strong> Wollo University</div>
+<div class="info"><strong>Degree:</strong> BSc Biotechnology</div>
+<div class="info"><strong>Year:</strong> Fourth Year</div>
+<div class="info"><strong>Graduation:</strong> 2027</div>
+<div class="info"><strong>Location:</strong> Ethiopia</div>
+<div class="info"><strong>Languages:</strong> Amharic, English</div>
+<div class="info"><strong>Career:</strong> Bioinformatics Research</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+<div class="container">
+<h2 class="section-title">Education</h2>
+<p class="section-subtitle">My academic journey.</p>
+
+<div class="card education">
+<h3>Bachelor of Science in Biotechnology</h3>
+<p>Wollo University, Ethiopia</p>
+<p>Fourth-year undergraduate student</p>
+<p>Expected Graduation: 2027</p>
+</div>
+
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+<div class="container">
+<h2 class="section-title">Technical Skills</h2>
+<p class="section-subtitle">My scientific and computational capabilities.</p>
+
+<div class="grid">
+
+<div class="card skill-card">
+<h3>Molecular Biology & Laboratory</h3>
+<p>
+PCR, DNA extraction, agarose gel electrophoresis,
+microbial culture, primer design, laboratory safety,
+and biological sample handling.
+</p>
+</div>
+
+<div class="card skill-card">
+<h3>Bioinformatics</h3>
+<p>
+Biological sequence analysis, reference genome
+exploration, in silico primer design, genome
+specificity assessment, and genomics tools.
+</p>
+</div>
+
+<div class="card skill-card">
+<h3>Programming & Software</h3>
+<p>
+Python, Streamlit, SQLite, Pandas, NumPy,
+Matplotlib, Git, and GitHub.
+</p>
+</div>
+
+<div class="card skill-card">
+<h3>Scientific Applications</h3>
+<p>
+Scientific literature review, research writing,
+technical documentation, Microsoft Word,
+Excel, and PowerPoint.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- RESEARCH -->
+<section id="research">
+<div class="container">
+<h2 class="section-title">Research Experience</h2>
+<p class="section-subtitle">Computational molecular biology research.</p>
+
+<div class="card project-card">
+<h3>In Silico Design and Genome-Wide Specificity Assessment of PCR Primers for Detection of the Avr1 Effector Gene in Phytophthora infestans</h3>
+
+<p>
+Worked on computational PCR primer design targeting
+the Avr1 effector gene. Explored reference genome
+sequences, evaluated primer melting temperatures
+and expected amplicon size, and performed
+sequence-based specificity assessment.
+</p>
+
+<div class="tags">
+<span>PCR Primer Design</span>
+<span>Bioinformatics</span>
+<span>Genomics</span>
+<span>Sequence Analysis</span>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<div class="container">
+<h2 class="section-title">Software Development Projects</h2>
+<p class="section-subtitle">Applying programming to practical scientific challenges.</p>
+
+<div class="grid">
+
+<div class="card project-card">
+<h3>Wollo University Laboratory Management System (WULMS)</h3>
+
+<p>
+A laboratory management software project designed
+to support six university laboratories through
+digital inventory, equipment, chemical, consumable,
+sample, and user management.
+</p>
+
+<div class="tags">
+<span>Python</span>
+<span>Streamlit</span>
+<span>SQLite</span>
+<span>Pandas</span>
+<span>GitHub</span>
+</div>
+
+<a class="project-link"
+href="https://github.com/yosefsewunet136-max/WULMS"
+target="_blank">
+View Project on GitHub →
+</a>
+</div>
+
+<div class="card project-card">
+<h3>Avr1 PCR Primer Research</h3>
+
+<p>
+Computational research involving PCR primer
+design and genome-wide specificity assessment
+for the Avr1 effector gene in Phytophthora infestans.
+</p>
+
+<div class="tags">
+<span>Biotechnology</span>
+<span>Molecular Biology</span>
+<span>Primer Design</span>
+</div>
+
+<a class="project-link" href="#research">
+Explore Research →
+</a>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+<div class="container">
+<h2 class="section-title">Experience</h2>
+<p class="section-subtitle">Research and collaborative experience.</p>
+
+<div class="card experience">
+<h3>CDT-Africa Internship</h3>
+<p>June 1 – September 1 | Year to be confirmed</p>
+<p>
+Participated in bioinformatics, data mining,
+biological research activities, scientific
+information review, and research documentation.
+</p>
+</div>
+
+<div class="card experience">
+<h3>Co-Developer – WULMS</h3>
+<p>Wollo University | 2026 – Present</p>
+<p>
+Collaborating with Rabia Seid on laboratory
+management software, including inventory,
+sample tracking, authentication, and reporting.
+</p>
+</div>
+
+</div>
+</section>
+
+<!-- CAREER -->
+<section id="interests">
+<div class="container">
+<h2 class="section-title">Career Interests</h2>
+<div class="card">
+<div class="tags">
+<span>Biotechnology</span>
+<span>Bioinformatics</span>
+<span>Molecular Biology</span>
+<span>Genomics</span>
+<span>Computational Biology</span>
+<span>Microbiology</span>
+<span>Scientific Research</span>
+<span>Software Development</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<div class="container">
+<h2 class="section-title">Get In Touch</h2>
+<p class="section-subtitle">
+I am open to research collaboration, internships,
+academic opportunities, and professional networking.
+</p>
+
+<div class="contact-grid">
+
+<div class="card contact-card">
+<h3>Email</h3>
+<p><a href="mailto:yosefsewunet136@gmail.com">
+yosefsewunet136@gmail.com</a></p>
+</div>
+
+<div class="card contact-card">
+<h3>Phone</h3>
+<p><a href="tel:+251925119676">+251 925 119 676</a></p>
+</div>
+
+<div class="card contact-card">
+<h3>GitHub</h3>
+<p>
+<a href="https://github.com/yosefsewunet136-max"
+target="_blank">Visit My GitHub Profile</a>
+</p>
+</div>
+
+<div class="card contact-card">
+<h3>Institution</h3>
+<p>Wollo University, Ethiopia</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Yosef Sewunet Mekonnen. All Rights Reserved.</p>
+<p>Biotechnology | Bioinformatics | Research | Software Development</p>
+</footer>
+
+</body>
+</html>
